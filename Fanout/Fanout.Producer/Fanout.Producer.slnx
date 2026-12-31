@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Fanout.Consumer1/Fanout.Consumer1.csproj" />
+  <Project Path="../Fanout.Consumer2/Fanout.Consumer2.csproj" />
+  <Project Path="Fanout.Producer.csproj" />
+</Solution>
