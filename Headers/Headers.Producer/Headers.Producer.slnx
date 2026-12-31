@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Headers.InvoiceQueue/Headers.InvoiceQueue.csproj" Id="6429d1cf-ece2-41f0-b3d6-4168b198c23c" />
+  <Project Path="../Headers.PdfReportConsumer/Headers.PdfReportConsumer.csproj" Id="ff8805f6-1086-48fa-b175-6af1f824e139" />
+  <Project Path="../Headers.XmlConsumer/Headers.XmlConsumer.csproj" Id="7df548a4-b120-4530-aba9-28ce309aeff8" />
+  <Project Path="Headers.Producer.csproj" />
+</Solution>
