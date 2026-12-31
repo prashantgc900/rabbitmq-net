@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../AllOrderConsumer/Topic.AllOrderConsumer.csproj" />
+  <Project Path="../Topic.OrderConsumer/Topic.OrderConsumer.csproj" />
+  <Project Path="../Topic.PaymentConsumer/Topic.PaymentConsumer.csproj" />
+  <Project Path="Topic.Producer.csproj" />
+</Solution>
