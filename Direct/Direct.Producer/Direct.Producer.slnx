@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Direct.BillingConsumer/Direct.BillingConsumer.csproj" />
+  <Project Path="../Direct.Consumer/Direct.EmailConsumer.csproj" />
+  <Project Path="Direct.Producer.csproj" />
+</Solution>
