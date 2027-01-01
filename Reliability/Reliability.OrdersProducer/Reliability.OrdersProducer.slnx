@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Reliability.DeadLetterQueue/Reliability.DeadLetterQueue.csproj" />
+  <Project Path="../Reliability.OrdersConsumer/Reliability.OrdersConsumer.csproj" />
+  <Project Path="Reliability.OrdersProducer.csproj" />
+</Solution>
